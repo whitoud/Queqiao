@@ -1,0 +1,10 @@
+
+com.queqiao.app.FilesStorageTest:.
+com.queqiao.app.RailInsetsTest:.
+com.queqiao.app.SessionTest:.
+
+Time: 132.698
+
+OK (3 tests)
+
+
