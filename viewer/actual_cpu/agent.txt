@@ -1,0 +1,8 @@
+online as mac-test-actual_cpu
+[OpenH264] this = 0x0x6000015e07e0, Warning:ParamValidation(), AdaptiveQuant(1) is not supported yet for screen content, auto turned off
+[OpenH264] this = 0x0x6000015e07e0, Warning:ParamValidation(), BackgroundDetection(1) is not supported yet for screen content, auto turned off
+session: yes
+frames sent: 756
+input events: 0
+typed: 
+ended: the viewer left

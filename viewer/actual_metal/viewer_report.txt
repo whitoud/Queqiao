@@ -1,0 +1,60 @@
+queqiao-viewer 0.3.1 (protocol 1)
+logged in as tester at 127.0.0.1:47931 (route: not a public address: as the routes say; as the routes say: from 127.0.0.1); this device: sjc22-be108-fba55cea-1c34-45db-9452-cf239eadc7aa-FA13F4D47273 (9930cf459fabff5b279b4b8e1503dadd)
+device: Metal or the CPU (macOS)
+agent: mac-test-actual_metal
+H.265 this PC decodes: Main, Main 10; recovery frames its decoders take: none
+decoder: VideoToolbox H.264
+decoder for H.265 ready: VideoToolbox H.265 (made in 0 ms)
+candidate host 127.0.0.1:50229
+gathered in 0 ms
+files: over QUIC (both sides offer it)
+this PC's monitor: 60 Hz
+relay choice: always through a relay off, relay server automatic; relay servers the account offers: none
+this PC's input method in the session window: off
+445 ms: ICE Checking
+445 ms: ICE Completed
+445 ms: DTLS out 1150 bytes [hs1], 127.0.0.1:50229 -> 127.0.0.1:65329
+445 ms: DTLS out 409 bytes [hs1], 127.0.0.1:50229 -> 127.0.0.1:65329
+445 ms: DTLS in 1149 bytes [hs2], 127.0.0.1:65329 -> 127.0.0.1:50229
+445 ms: DTLS in 820 bytes [hs2 enc46], 127.0.0.1:65329 -> 127.0.0.1:50229
+path after 445 ms: direct to 127.0.0.1:65329 (from 127.0.0.1:50229)
+Caps Lock here: off (told to that PC)
+446 ms: files: QUIC connected
+1071 ms: path round trip (STUN), shortest so far: 1.1 ms
+1071 ms: video in: 36 packets, 0 NACKs and 1 PLIs sent, loss 0.0 %
+actual size test: the window at 384x216 for pictures of 640x360
+2071 ms: path round trip (STUN), shortest so far: 0.4 ms
+4073 ms: path round trip (STUN), shortest so far: 0.3 ms
+actual size test: 1:1 true, cropped true (Span { left: 0, top: 0, width: 372, height: 204 } of 640x360 in (372, 204)), scroll bars true (window (384, 216)), shown so true, top left is that screen's true
+actual size test: the bottom bar's thumb dragged 74 px true
+actual size test: scrolled to (127, 0) true, shown so true, the window's left edge is that screen's column 127 true
+actual size test: the bottom bar's track clicked true
+actual size test: after the track's click at (268, 0) true; nothing sent to that PC by the bar true (0 inputs before, 0 now)
+actual size test: fitted again true, the whole picture in the whole window true (Span { left: 0, top: 0, width: 384, height: 216 } in (384, 216)): PASS
+present: Metal on Apple Paravirtual device (BT.709 shader, display sync)
+connected after 445 ms, first picture after 549 ms
+25.2 s: 757 frames received (0 after a loss, 0.14 MB), 757 decoded, 742 shown
+before the first picture: 13 frames without a keyframe (a keyframe asked for)
+arrival course, every second (Mbit/s@frames shown, L after a loss): 0.1@28 0.0@30 0.0@30 0.0@31 0.0@30 0.0@30 0.0@31 0.0@30 0.0@31 0.0@30 0.0@31 0.0@30 0.0@31 0.0@30 0.0@31 0.0@30 0.0@30 0.0@30 0.0@31 0.0@30 0.0@31 0.0@30 0.0@31 0.0@30
+after a loss: the last good picture kept 0 times, 0 frames held back until a keyframe or a recovery frame; 0 recovered from without a keyframe (0 asked for again, the recovery frame lost; 0 given up for a keyframe)
+pictures decoded but not shown, newer frames waiting already: 15
+decode, ms: median 1.84, p95 5.48, max 53.48 (n=757)
+network round trips, first minute, ms: 5 8 11 12 4 9 4 2 3 10 1 7 7 6 0 5 6 1 5 1 6 4 7 9 7 4 6 3 8 9 7 3 11 5 7 8 15 3 3 2 10 10 8 5 4 11 2 9 4
+network round trip, ms: median 5.73, p95 10.78, max 14.55 (n=49)
+arrival -> shown, ms: median 2.03, p95 5.94, max 104.41 (n=742)
+agent: screen change -> sent, ms: median NaN, p95 NaN, max NaN (n=0)
+screen change -> shown (agent + half round trip + viewer), ms: median NaN, p95 NaN, max NaN (n=0)
+input events sent: 0 (0 pointer moves left out, a later one sent in their place)
+frames by codec: H.264 757, AV1 0, H.265 0 (this PC decodes AV1: false, on its GPU: false)
+pointer: 0 shapes from that PC, 0 again by their fingerprint
+window title: Queqiao - mac-test-actual_metal | 9 ms | 30 fps | 43 kbit/s | direct
+last picture size: 640x360
+sound to: the default output
+sound: to the default output: 0 packets (0 kB) received, 0 frames played, 0 concealed, 0 dropped
+clipboard: 0 received, 0 sent; test text from the other side received: no
+clipboard images: 0 received, 0 sent; test image from the other side received: no
+loop, window messages, ms: median 0.00, p95 0.00, max 0.18 (n=3368) (0 over 50 ms)
+loop, frame arrival -> picked up, ms: median 0.03, p95 0.07, max 396.63 (n=757) (15 over 50 ms)
+loop, present, ms: median 0.13, p95 0.26, max 101.35 (n=742) (1 over 50 ms)
+ended: time is up
+RESULT PASS

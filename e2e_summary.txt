@@ -1,0 +1,125 @@
+--- build
+--- this Mac
+ProductName:		macOS ProductVersion:		15.8.2 BuildVersion:		24H232 
+System Integrity Protection status: disabled.
+--- permissions
+agent's own check: screen=1 accessibility=1
+--- the test window
+--- server
+--- agent and probe
+147 frames (0.09 MB), 2 keyframes, 0 sound packets
+13 seconds of figures with a round trip
+files: sent "phone_upload.bin" (3000000 bytes), fetched "report.bin" (2000000 bytes)
+paused 2500 ms: 0 frames meanwhile, a keyframe 12 ms after coming back
+CORE_PROBE_PASS frames=147 keyframes=2 audio=0
+queqiao-agent 0.3.1 (protocol 1)
+without the Queqiao service: the Queqiao service is not installed or does not run
+permissions: Screen Recording granted, Accessibility granted, displays 1
+menu bar icon shown; this account's devices may control this Mac: yes; ask first: no
+clipboard shared, files accepted, command lines allowed
+logged in as tester at 127.0.0.1:47767 (route: not a public address: as the routes say; as the routes say: from 127.0.0.1); this device: iad20-eo1212-743f31d4-c6d4-4d99-aa35-e6bc57ea2b41-92F54C6EEDF4 (6356ff6d71b5a9b991d20c85a9a2245e); 1 devices on the account
+notification: a new device, core probe
+session 1: viewer core probe (79a98d3ef4ac7dee2bace9d75d7db10d)
+keep awake: the Mac does not sleep during the session
+screen 1024x768 at 60 Hz on macOS
+encoder: VideoToolbox H.264 4:2:0 (hardware, low-latency) (hardware) at 1024x768, 60 fps, 4.7 Mbit/s; convert: none (the encoder takes the captured surface)
+input through Quartz events
+viewer: core probe
+candidate host 127.0.0.1:60640
+gathered in 0 ms
+files: over QUIC (both sides offer it)
+video parity (FEC): on, the viewer rebuilds lost packets from it
+68 ms: ICE Checking
+pointer: shown at 0.1 s
+193 ms: sound from: the Mac's sound
+275 ms: ICE Completed
+275 ms: DTLS in 1150 bytes [hs1], 127.0.0.1:50654 -> 127.0.0.1:60640
+276 ms: DTLS in 409 bytes [hs1], 127.0.0.1:50654 -> 127.0.0.1:60640
+277 ms: DTLS out 717 bytes [hs2 hs11 hs12 hs13 hs14], 127.0.0.1:60640 -> 127.0.0.1:50654
+277 ms: DTLS in 622 bytes [hs11 hs16 hs15 ccs enc22], 127.0.0.1:50654 -> 127.0.0.1:60640
+278 ms: DTLS out 634 bytes [hs4 ccs enc22], 127.0.0.1:60640 -> 127.0.0.1:50654
+path after 292 ms: direct to 127.0.0.1:50654 (from 127.0.0.1:60640)
+touch taken; game controllers: game controllers are not played on this system yet
+292 ms: files: QUIC connected
+command from the viewer: picture: H.264 (VideoToolbox H.264 4:2:0 (hardware, low-latency))
+1084 ms: path round trip (STUN), shortest so far: 0.2 ms
+1084 ms: video out: 35 packets, 0 NACKs and 0 PLIs received; parity 5 %: 1 for 30 packets (0 of them left out while the link was full, 0 kept then for keyframes)
+file data received: MB each second: 3.0; pauses of 150 ms or more: 0 (longest 0 ms, 0.0 s in all); kB each 100 ms (first 30 s): 3000
+file received: /tmp/macos_results/e2e/home/Downloads/Queqiao/phone_upload.bin (3000000 bytes, SHA-256 checked) after 2.0 s
+file data sent: MB each second: 2.0; pauses of 150 ms or more: 0 (longest 0 ms, 0.0 s in all); kB each 100 ms (first 30 s): 2000
+file sent: report.bin (2000000 bytes, checked by the viewer) after 2.1 s
+3297 ms: control channel: data again after 1006 ms
+4069 ms: path round trip (STUN), shortest so far: 0.2 ms
+6086 ms: video out: 118 packets, 0 NACKs and 0 PLIs received, 0 lost by the other side's count; parity 5 %: 5 for 116 packets (0 of them left out while the link was full, 0 kept then for keyframes)
+6303 ms: control channel: data again after 1000 ms
+--- the test window's log
+ready 512 384
+mouse left down for this app at 511 383 from the top left (pointer now 511 384 from the bottom left) clicks 1 window "Queqiao test window"
+click 511 384
+mouse wheel for this app at 511 383 from the top left (pointer now 511 384 from the bottom left) window "Queqiao test window"
+wheel -3.0 precise false phase 0
+key 12
+text q
+key 0
+text qt
+key 0
+text qty
+key 0
+text qtyp
+key 0
+text qtype
+key 0
+text qtyped
+key 0
+text qtyped 
+key 0
+text qtyped 中
+key 0
+text qtyped 中文
+key 0
+text qtyped 中文 
+key 0
+text qtyped 中文 é
+key 36
+text qtyped 中文 é\n
+mouse move for another app at 511 383 from the top left (pointer now 511 384 from the bottom left)
+mouse move for this app at 460 306 from the top left (pointer now 460 461 from the bottom left) window "Queqiao test window"
+mouse move for this app at 511 322 from the top left (pointer now 511 445 from the bottom left) window "Queqiao test window"
+mouse wheel for this app at 511 322 from the top left (pointer now 511 445 from the bottom left) window "Queqiao test window"
+wheel 15.0 precise true phase 1
+mouse wheel for this app at 511 322 from the top left (pointer now 511 445 from the bottom left) window "Queqiao test window"
+wheel 31.0 precise true phase 4
+mouse wheel for this app at 511 322 from the top left (pointer now 511 445 from the bottom left) window "Queqiao test window"
+wheel 46.0 precise true phase 4
+mouse wheel for this app at 511 322 from the top left (pointer now 511 445 from the bottom left) window "Queqiao test window"
+wheel 30.0 precise true phase 4
+mouse wheel for this app at 511 322 from the top left (pointer now 511 445 from the bottom left) window "Queqiao test window"
+wheel 31.0 precise true phase 4
+mouse wheel for this app at 511 322 from the top left (pointer now 511 445 from the bottom left) window "Queqiao test window"
+wheel 0.0 precise true phase 8
+mouse move for this app at 460 383 from the top left (pointer now 460 384 from the bottom left) window "Queqiao test window"
+mouse move for this app at 511 383 from the top left (pointer now 511 384 from the bottom left) window "Queqiao test window"
+magnify 0.19987793266773224 phase 1
+magnify 0.1665818989276886 phase 4
+magnify 0.1430128663778305 phase 4
+magnify 0.23606784641742706 phase 4
+magnify 0.10002288967370987 phase 4
+magnify 0.25115469098091125 phase 4
+magnify 0.07138964533805847 phase 4
+magnify 0.0 phase 8
+rotate 15.821952 phase 1
+rotate 10.0674 phase 4
+rotate 13.909121 phase 4
+rotate 8.412607 phase 4
+rotate 0.0 phase 8
+received picture: received.png
+MACOS_TOUCH_PASS
+sound: 0 sound packets
+--- viewer by address
+loop, window messages, ms: median 0.00, p95 0.00, max 0.05 (n=2754) (0 over 50 ms)
+loop, frame arrival -> picked up, ms: median 0.02, p95 0.08, max 559.10 (n=985) (35 over 50 ms)
+loop, present, ms: median 0.10, p95 0.13, max 21.85 (n=950) (0 over 50 ms)
+ended: the agent ended the session
+RESULT PASS
+MACOS_VIEWER_PASS
+MACOS_E2E_PASS

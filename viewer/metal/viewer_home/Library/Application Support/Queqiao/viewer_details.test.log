@@ -1,0 +1,62 @@
+=== 2026-12-06 07:43 mac-test-metal
+1446 ms: the session loop is stuck in starting: 1235 ms so far
+1736 ms: the session loop was stuck in starting for 1525 ms in all
+1737 ms: path: direct to 127.0.0.1:53046 (from 127.0.0.1:50023)
+1758 ms: pictures at 640x360
+queqiao-viewer 0.3.1 (protocol 1)
+logged in as tester at 127.0.0.1:47931 (route: not a public address: as the routes say; as the routes say: from 127.0.0.1); this device: sjc22-be108-fba55cea-1c34-45db-9452-cf239eadc7aa-FA13F4D47273 (c6184e04ccba2ea381112bdbacc0f837)
+device: Metal or the CPU (macOS)
+agent: mac-test-metal
+H.265 this PC decodes: Main, Main 10; recovery frames its decoders take: none
+decoder: VideoToolbox H.264
+decoder for H.265 ready: VideoToolbox H.265 (made in 0 ms)
+candidate host 127.0.0.1:50023
+gathered in 0 ms
+files: over QUIC (both sides offer it)
+this PC's monitor: 60 Hz
+relay choice: always through a relay off, relay server automatic; relay servers the account offers: none
+this PC's input method in the session window: off
+1737 ms: ICE Checking
+1737 ms: ICE Completed
+1737 ms: DTLS out 1150 bytes [hs1], 127.0.0.1:50023 -> 127.0.0.1:53046
+1737 ms: DTLS out 409 bytes [hs1], 127.0.0.1:50023 -> 127.0.0.1:53046
+1737 ms: DTLS in 1149 bytes [hs2], 127.0.0.1:53046 -> 127.0.0.1:50023
+1737 ms: DTLS in 821 bytes [hs2 enc46], 127.0.0.1:53046 -> 127.0.0.1:50023
+path after 1737 ms: direct to 127.0.0.1:53046 (from 127.0.0.1:50023)
+Caps Lock here: off (told to that PC)
+1737 ms: files: QUIC connected
+1903 ms: path round trip (STUN), shortest so far: 0.3 ms
+2034 ms: picture /tmp/macos_results/viewer/metal/after_keyframe_1.bmp
+2211 ms: video in: 69 packets, 0 NACKs and 1 PLIs sent, loss 0.0 %
+session picture: /tmp/macos_results/viewer/metal/viewer_session.bmp
+control center open after the click: true
+control center column: /tmp/macos_results/viewer/metal/viewer_panel_column.bmp
+control center picture: /tmp/macos_results/viewer/metal/viewer_panel.bmp
+control center closed: true
+session picture: /tmp/macos_results/viewer/metal/viewer_session_tucked.bmp
+present: Metal on Apple Paravirtual device (BT.709 shader, display sync)
+connected after 1737 ms, first picture after 1859 ms
+15.2 s: 452 frames received (0 after a loss, 0.09 MB), 452 decoded, 395 shown
+before the first picture: 16 frames without a keyframe (a keyframe asked for)
+arrival course, every second (Mbit/s@frames shown, L after a loss): 0.2@26 0.0@30 0.0@30 0.0@29 0.0@30 0.0@31 0.0@30 0.0@30 0.0@31 0.0@31 0.0@30 0.0@30 0.0@31
+after a loss: the last good picture kept 0 times, 0 frames held back until a keyframe or a recovery frame; 0 recovered from without a keyframe (0 asked for again, the recovery frame lost; 0 given up for a keyframe)
+pictures decoded but not shown, newer frames waiting already: 57
+decode, ms: median 2.31, p95 3.50, max 27.72 (n=452)
+network round trips, first minute, ms: 1 12 10 5 8 15 7 11 4 8 10 2 7 15 12 8 3 6 13 4 5 7 11 7 10 10
+network round trip, ms: median 8.25, p95 14.60, max 14.80 (n=26)
+arrival -> shown, ms: median 2.58, p95 3.75, max 1229.86 (n=395)
+agent: screen change -> sent, ms: median NaN, p95 NaN, max NaN (n=0)
+screen change -> shown (agent + half round trip + viewer), ms: median NaN, p95 NaN, max NaN (n=0)
+input events sent: 0 (0 pointer moves left out, a later one sent in their place)
+frames by codec: H.264 452, AV1 0, H.265 0 (this PC decodes AV1: false, on its GPU: false)
+pointer: 0 shapes from that PC, 0 again by their fingerprint
+window title: Queqiao - mac-test-metal | 10 ms | 30 fps | 46 kbit/s | direct
+last picture size: 640x360
+sound to: the default output
+sound: to the default output: 0 packets (0 kB) received, 0 frames played, 0 concealed, 0 dropped
+clipboard: 0 received, 0 sent; test text from the other side received: no
+clipboard images: 0 received, 0 sent; test image from the other side received: no
+loop, window messages, ms: median 0.00, p95 0.00, max 91.98 (n=1731) (1 over 50 ms)
+loop, frame arrival -> picked up, ms: median 0.04, p95 1018.10, max 1498.24 (n=452) (59 over 50 ms)
+loop, present, ms: median 0.22, p95 0.30, max 7.81 (n=395) (0 over 50 ms)
+ended: time is up
